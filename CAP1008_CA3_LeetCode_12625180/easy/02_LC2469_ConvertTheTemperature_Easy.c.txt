@@ -1,7 +1,4 @@
-/*
- * LeetCode 2469 - Convert the Temperature
- * Difficulty: Easy
- */
+
 #include <stdlib.h>
 
 double* convertTemperature(double celsius, int* returnSize) {
